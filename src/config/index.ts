@@ -28,14 +28,14 @@ export const SITE_CONTENT: SiteContent = {
     tagline: "Learn deeply. Build scalably. Share willingly.",
     specialty: "Software Engineer & Backend Developer",
     summary:
-      "Computer Science undergraduate at BINUS University specializing in robust server-side architecture, message brokering, database engineering, and automated enterprise data pipelines.",
+      "Computer Science undergraduate at BINUS University specializing in robust server-side architecture, message brokering, database engineering, and enterprise data pipelines.",
     email: "abrahamkusnadi@gmail.com",
     resumeUrl: "https://www.linkedin.com/in/abrahamkusnadi",
   },
   about: {
     description: [
       "I am a Computer Science student at BINUS University and a Backend Developer focused on building scalable microservices with Go (Gin) and Java Spring Boot.",
-      "Across pre-production and production environments, I ensure system reliability through SSL/TLS security also API validation.",
+      "Across pre-production and production environments, I ensure system reliability through SSL/TLS security and API input validation.",
       "Beyond backend engineering, I build real-time ETL monitoring portals with React and Next.js, and have mentored 50+ junior developers at BNCC in backend architecture and RESTful API best practices.",
     ],
     image: "/abraham-kusnadi-big.png",
@@ -73,8 +73,9 @@ export const SITE_CONTENT: SiteContent = {
         "GitLab CI/CD",
         "Docker",
         "Splunk",
-        "Sonarqube",
-        "Jenkins"
+        "SonarQube",
+        "Jenkins",
+        "Jira",
       ],
     },
     {
@@ -91,7 +92,7 @@ export const SITE_CONTENT: SiteContent = {
       items: [
         "React & Next.js",
         "TypeScript",
-        "Astro  ",
+        "Astro",
         "Tailwind CSS",
         "Figma",
       ],
@@ -110,8 +111,8 @@ export const SITE_CONTENT: SiteContent = {
       items: [
         "JUnit (Unit Testing)",
         "Postman (API Testing)",
-        "Wiremock (API Simulation)",
-        "Cypress (E2E Testing)"
+        "WireMock (API Simulation)",
+        "Cypress (E2E Testing)",
       ],
     },
   ],
@@ -122,7 +123,7 @@ export const SITE_CONTENT: SiteContent = {
       startDate: "February 2026",
       endDate: "Present",
       summary: [
-        "Engineered enterprise microservices using Go (Gin) and Java Spring Boot (WebFlux/R2DBC) alongside asynchronous automated SFTP extraction services for blasting billing report from Splunk",
+        "Engineered enterprise microservices using Go (Gin) and Java Spring Boot (WebFlux/R2DBC), building asynchronous, on-demand SFTP extraction services to generate and deliver billing blasting reports from Splunk.",
         "Configured GitLab CI/CD pre-production & to-be-production deployment pipelines, managed SSL/TLS certificates and Java keystores/truststores, and deployed WireMock API simulators to ensure reliable service integrations.",
         "Enforced strict RESTful API input validation, authored comprehensive JUnit test suites, and monitored production workflows via Splunk to minimize regression risks.",
         "Developed interactive web portals using React and Next.js to support real-time ETL pipeline monitoring and data reconciliation.",
@@ -203,32 +204,11 @@ export const SITE_CONTENT: SiteContent = {
       image: "/himti.jpg",
       roles: [
         {
-          title: "Registration & Fundraising Staff — HIMTI 33rd Anniversary \"INSIGHT\"",
-          periodRole: "Aug 2025 - Oct 2025",
+          title: "Academic Event Committee Member — Fundraising, Promotion & Registration",
+          periodRole: "Mar 2025 - Oct 2025",
           description:
-            "Executed attendee registration pipelines and managed fundraising campaigns, coordinating directly with external sponsors and event participants.",
+            "Served across Fundraising, Promotion, and Registration divisions for major campus events including HIMTI's 33rd Anniversary \"INSIGHT\", TECHNO 2025, and TECHFEST 2025. Managed attendee registration pipelines, coordinated with external media partners, and executed digital promotional campaigns.",
           certificateLink: "/himti-anniv.png",
-        },
-        {
-          title: "BURAM Division Staff — TECHNO 2025 & Expo",
-          periodRole: "May 2025 - Sep 2025",
-          description:
-            "Drove student engagement at the BINUS Organization Expo and coordinated venue logistics and audience flow during TECHNO 2025 at BRIN Thamrin.",
-          certificateLink: "/himti-techno.pdf",
-        },
-        {
-          title: "Promotional Division Staff — TECHFEST 2025",
-          periodRole: "Mar 2025 - Jul 2025",
-          description:
-            "Managed digital communication channels and maintained institutional media partner networks to maximize digital reach and participant turnout.",
-          certificateLink: "/himti-techfest.png",
-        },
-        {
-          title: "Registration Staff — Breaking into Software Engineering",
-          periodRole: "Mar 2025 - May 2025",
-          description:
-            "Managed on-site verification, attendee credential validation, and post-event attendance analytics reporting.",
-          certificateLink: "/himti-seminar.jpg",
         },
       ],
     },
